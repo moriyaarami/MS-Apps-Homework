@@ -1,0 +1,54 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.5);
+
+    z-index: 1000;
+}
+
+.modal {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    width: 420px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+}
+
+.modal h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.modal p {
+    margin: 5px 0;
+}
+
+.closeButton {
+    margin-top: 20px;
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 6px;
+    background-color: #333;
+    color: white;
+
+    cursor: pointer;
+}
+
+.closeButton:hover {
+    background-color: #555;
+}
