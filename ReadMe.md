@@ -1,11 +1,11 @@
-# Pixabay Images App
 
-React application that displays images from Pixabay API.
+
+A React application that allows users to browse images from the Pixabay API.
 
 ## Features
 - Browse images by category
-- Image modal with details
-- Pagination
+- View image details in a modal
+- Pagination (next / prev)
 - Redux state management
 
 ## Technologies
@@ -13,9 +13,25 @@ React application that displays images from Pixabay API.
 - Redux Toolkit
 - JavaScript
 - CSS
+- Node.js (API proxy)
 
 ## Installation
 
-```bash
+1. Clone the repository
+git clone https://github.com/username/project-name
+
+2. Install dependencies
 npm install
+
+3. Run the project
 npm run dev
+
+## Project Structure
+
+
+src
+├── components
+├── modals
+├── services
+├── store
+└── App.jsx
