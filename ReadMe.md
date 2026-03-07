@@ -26,12 +26,4 @@ npm install
 3. Run the project
 npm run dev
 
-## Project Structure
 
-
-src
-├── components
-├── modals
-├── services
-├── store
-└── App.jsx
