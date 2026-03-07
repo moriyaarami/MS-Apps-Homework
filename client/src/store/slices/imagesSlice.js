@@ -1,10 +1,12 @@
 import { createAsyncThunk, createSlice } from "@reduxjs/toolkit"
 import axios from "axios"
 
+const URL = import.meta.env.VITE_API_URL || 'http://localhost:4000/api/images'
+
 /* async thunk= server call */
 export const fetchImagesByCategory = createAsyncThunk('images/fetchByCategory',
     async (category) => {
-        const res = await axios.get(`http://localhost:4000/api/images?category=${category}`)
+        const res = await axios.get(`${URL}?category=${category}`)
         return res.data.images
     }
 )
@@ -13,7 +15,7 @@ export const fetchImagesByPage = createAsyncThunk(
     "images/fetchByPage",
     async ({ category, page }) => {
         const res = await axios.get(
-            `http://localhost:4000/api/images?category=${category}&page=${page}`
+            `${URL}?category=${category}&page=${page}`
         );
         return res.data.images; // מחזיר את התמונות של העמוד
     }
